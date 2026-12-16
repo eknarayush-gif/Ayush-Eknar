@@ -1,0 +1,6 @@
+{
+  "name": "Ivory All Day Dining",
+  "description": "Premium all-day luxury dining in Swargate, Pune offering Indian culinary classics, dedicated Jain specialties, table reservations, and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

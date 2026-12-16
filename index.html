@@ -1,0 +1,3593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ivory All Day Dining | Luxury Fine Dining in Swargate, Pune</title>
+  <meta name="description" content="Ivory All Day Dining in Swargate, Pune — refined Indian &amp; Jain cuisine, peaceful family ambiance, 4.7★ rated dining (12:00 PM – 11:30 PM), table reservations, and WhatsApp ordering." />
+  <meta property="og:title" content="Ivory All Day Dining | Luxury Fine Dining in Swargate, Pune" />
+  <meta property="og:description" content="Experience refined all-day dining, dedicated Jain specials, and warm hospitality at Ivory All Day Dining, Swargate, Pune." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+    :root {
+      --ivory: #FFFFF5;
+      --ivory-surface: #F7F6EA;
+      --ivory-elevated: #FFFFFF;
+      --gold: #D4AF37;
+      --gold-text: #8A6A0A;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --charcoal: #2D2D2D;
+      --charcoal-deep: #1E1E1C;
+      --charcoal-muted: #5A5A55;
+      --emerald: #2ECC71;
+      --emerald-text: #147A3E;
+      --emerald-soft: rgba(46, 204, 113, 0.12);
+      --danger: #B42318;
+      --border-hairline: rgba(45, 45, 45, 0.12);
+      --border-gold: rgba(212, 175, 55, 0.42);
+      --shadow-soft: 0 10px 30px rgba(45, 45, 45, 0.06);
+      --shadow-hover: 0 18px 38px rgba(45, 45, 45, 0.10);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-body: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--ivory);
+      color: var(--charcoal);
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--ivory);
+      color: var(--charcoal);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold-text);
+      outline-offset: 3px;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 1000;
+      background: var(--charcoal);
+      color: var(--ivory);
+      padding: 10px 18px;
+      font-weight: 600;
+    }
+    .skip-link:focus {
+      left: 16px;
+      top: 16px;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding-inline: 16px;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, .font-display {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+
+    .eyebrow {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--gold-text);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      color: var(--charcoal);
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--charcoal-muted);
+      max-width: 62ch;
+    }
+
+    /* Top Navigation Bar (Strict 3-Zone Contract) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 245, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
+      transition: box-shadow 200ms var(--ease-out);
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 4px 20px rgba(45, 45, 45, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      height: 68px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: -0.015em;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--charcoal-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding-block: 6px;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms var(--ease-out);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--charcoal);
+    }
+
+    .nav-link.active::after,
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary {
+      background-color: var(--charcoal);
+      color: var(--ivory);
+      border-color: var(--charcoal);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--charcoal-deep);
+      box-shadow: 0 6px 18px rgba(45, 45, 45, 0.16);
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--charcoal-deep);
+      border-color: var(--gold);
+    }
+
+    .btn-gold:hover {
+      background-color: #C5A02C;
+      box-shadow: 0 6px 18px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-emerald {
+      background-color: var(--emerald-text);
+      color: #FFFFFF;
+      border-color: var(--emerald-text);
+    }
+
+    .btn-emerald:hover {
+      background-color: #106532;
+      box-shadow: 0 6px 18px rgba(20, 122, 62, 0.24);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--charcoal);
+      border-color: var(--border-hairline);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--charcoal);
+      background-color: rgba(45, 45, 45, 0.04);
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      min-height: 40px;
+      font-size: 0.875rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border-hairline);
+      background: transparent;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      color: var(--charcoal);
+    }
+
+    @media (max-width: 900px) {
+      .desktop-nav {
+        display: none;
+      }
+      .header-actions .btn-header-cta {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+    }
+
+    /* Mobile Slide-In Navigation Drawer */
+    .mobile-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(30, 30, 28, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 300ms var(--ease-out);
+    }
+
+    .mobile-drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(320px, 86vw);
+      z-index: 210;
+      background: var(--ivory);
+      border-left: 1px solid var(--border-hairline);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transform: translateX(100%);
+      transition: transform 350ms var(--ease-out);
+    }
+
+    .mobile-drawer.open {
+      transform: translateX(0);
+    }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 28px;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      min-height: 44px;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--charcoal);
+      border-radius: var(--radius-sm);
+      transition: background-color 180ms var(--ease-out);
+    }
+
+    .mobile-nav-link.active,
+    .mobile-nav-link:hover {
+      background-color: var(--ivory-surface);
+      color: var(--gold-text);
+    }
+
+    /* Page Sections & Smooth Anchor Routing Transitions */
+    main {
+      flex: 1 0 auto;
+    }
+
+    .page-view {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    .page-view.active {
+      display: block;
+      animation: pageEnter 420ms var(--ease-out) forwards;
+    }
+
+    @keyframes pageEnter {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .stagger-item {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: staggerFade 480ms var(--ease-out) forwards;
+    }
+
+    .stagger-1 { animation-delay: 60ms; }
+    .stagger-2 { animation-delay: 140ms; }
+    .stagger-3 { animation-delay: 220ms; }
+    .stagger-4 { animation-delay: 300ms; }
+
+    @keyframes staggerFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Image Resilience Container */
+    .media-frame {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #2D2D2D 0%, #3F3B32 100%);
+    }
+
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 450ms var(--ease-out);
+    }
+
+    .media-fallback {
+      position: absolute;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 20px;
+      text-align: center;
+      color: var(--ivory);
+      background: linear-gradient(145deg, #2D2D2D 0%, #3E392C 100%);
+    }
+
+    .media-frame.is-broken img {
+      display: none;
+    }
+
+    .media-frame.is-broken .media-fallback {
+      display: flex;
+    }
+
+    /* Hero Section with Parallax */
+    .hero-section {
+      position: relative;
+      min-height: clamp(540px, 76vh, 720px);
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background-color: var(--charcoal-deep);
+    }
+
+    .hero-bg-wrap {
+      position: absolute;
+      inset: -10% 0;
+      z-index: 1;
+      will-change: transform;
+      transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.06);
+    }
+
+    .hero-bg-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        to top,
+        rgba(24, 24, 22, 0.90) 0%,
+        rgba(24, 24, 22, 0.54) 52%,
+        rgba(24, 24, 22, 0.28) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      padding-block: 64px 56px;
+      color: var(--ivory);
+    }
+
+    .hero-meta-line {
+      font-size: 0.9375rem;
+      color: #E7DFC5;
+      margin-bottom: 16px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 4.5vw, 3.85rem);
+      color: var(--ivory);
+      max-width: 18ch;
+      margin-bottom: 18px;
+      line-height: 1.1;
+    }
+
+    .hero-desc {
+      font-size: 1.0625rem;
+      color: rgba(255, 255, 245, 0.88);
+      max-width: 56ch;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* Key Facts Strip */
+    .facts-strip {
+      background: var(--ivory-surface);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      padding-block: 24px;
+    }
+
+    .fact-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .fact-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-text);
+      letter-spacing: 0.04em;
+    }
+
+    .fact-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    @media (max-width: 900px) {
+      .facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .facts-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+
+    /* Section Spacing */
+    .section-block {
+      padding-block: 72px;
+    }
+
+    .section-block.alt-surface {
+      background-color: var(--ivory-surface);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    /* Featured Dishes Carousel */
+    .carousel-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--ivory-elevated);
+      color: var(--charcoal);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 180ms var(--ease-out), border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .icon-btn:hover {
+      border-color: var(--charcoal);
+      background-color: var(--ivory-surface);
+      transform: translateY(-1px);
+    }
+
+    .carousel-viewport {
+      overflow: hidden;
+    }
+
+    .carousel-track {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: calc((100% - 48px) / 3);
+      gap: 24px;
+      transition: transform 420ms var(--ease-out);
+    }
+
+    @media (max-width: 1024px) {
+      .carousel-track {
+        grid-auto-columns: calc((100% - 24px) / 2);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .carousel-track {
+        grid-auto-columns: 100%;
+      }
+    }
+
+    .dish-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out), border-color 220ms var(--ease-out);
+    }
+
+    .dish-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--border-gold);
+    }
+
+    .dish-card:hover .media-frame img {
+      transform: scale(1.04);
+    }
+
+    .dish-card-media {
+      aspect-ratio: 4 / 3;
+    }
+
+    .dish-card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .dish-meta-text {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-text);
+    }
+
+    .dish-meta-text.is-jain {
+      color: var(--emerald-text);
+    }
+
+    .dish-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dish-title {
+      font-size: 1.25rem;
+      color: var(--charcoal);
+    }
+
+    .dish-price {
+      font-weight: 700;
+      font-size: 1.0625rem;
+      color: var(--charcoal);
+      white-space: nowrap;
+    }
+
+    .dish-desc {
+      font-size: 0.925rem;
+      color: var(--charcoal-muted);
+      flex: 1;
+    }
+
+    .dish-card-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* 3-Column Ambiance Showcase Grid */
+    .ambiance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .ambiance-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ambiance-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out);
+    }
+
+    .ambiance-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .ambiance-card:hover .media-frame img {
+      transform: scale(1.03);
+    }
+
+    .ambiance-media {
+      aspect-ratio: 4 / 3;
+    }
+
+    .ambiance-body {
+      padding: 20px;
+    }
+
+    .ambiance-body h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .ambiance-body p {
+      font-size: 0.9375rem;
+      color: var(--charcoal-muted);
+    }
+
+    /* Popular Times Bar */
+    .popular-panel {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (max-width: 640px) {
+      .popular-panel {
+        padding: 20px;
+      }
+    }
+
+    .day-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 4px;
+      background: var(--ivory-surface);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .day-tab {
+      padding: 8px 14px;
+      min-height: 40px;
+      border: none;
+      background: transparent;
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--charcoal-muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+    }
+
+    .day-tab.active {
+      background: var(--charcoal);
+      color: var(--ivory);
+    }
+
+    .popular-bars {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+      align-items: end;
+      height: 180px;
+      margin-top: 28px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      gap: 8px;
+    }
+
+    .bar-track {
+      width: 100%;
+      max-width: 34px;
+      height: 135px;
+      display: flex;
+      align-items: flex-end;
+      background: rgba(45, 45, 45, 0.04);
+      border-radius: 4px 4px 0 0;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      width: 100%;
+      height: var(--bar-h, 40%);
+      background: linear-gradient(180deg, var(--gold) 0%, #A9851C 100%);
+      border-radius: 4px 4px 0 0;
+      transform-origin: bottom center;
+      transform: scaleY(0);
+      animation: growBar 600ms var(--ease-out) forwards;
+      animation-delay: var(--bar-delay, 0ms);
+      transition: filter 180ms var(--ease-out);
+    }
+
+    .bar-fill.peak {
+      background: linear-gradient(180deg, var(--charcoal) 0%, #181816 100%);
+    }
+
+    .bar-col:hover .bar-fill {
+      filter: brightness(1.1);
+    }
+
+    @keyframes growBar {
+      to {
+        transform: scaleY(1);
+      }
+    }
+
+    .bar-hour {
+      font-size: 0.75rem;
+      color: var(--charcoal-muted);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 640px) {
+      .popular-bars {
+        gap: 4px;
+      }
+      .bar-hour {
+        font-size: 0.65rem;
+      }
+    }
+
+    .popular-summary {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Page Hero Banner (About, Menu, Reservations, Contact) */
+    .page-header {
+      padding-block: 56px 40px;
+      background: var(--ivory-surface);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .page-header h1 {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      color: var(--charcoal);
+      margin-bottom: 12px;
+    }
+
+    /* About Page */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 900px) {
+      .split-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    .about-media {
+      border-radius: var(--radius-md);
+      min-height: 360px;
+      height: 100%;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .value-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out);
+    }
+
+    .value-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-gold);
+    }
+
+    .editorial-num {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--gold-text);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 900px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .team-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out);
+    }
+
+    .team-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .monogram-seal {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--ivory-surface);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--gold-text);
+    }
+
+    /* Menu Page */
+    .menu-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-tab {
+      padding: 10px 18px;
+      min-height: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+      background: var(--ivory-elevated);
+      color: var(--charcoal-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .filter-tab:hover {
+      border-color: var(--charcoal);
+      color: var(--charcoal);
+    }
+
+    .filter-tab.active {
+      background: var(--charcoal);
+      color: var(--ivory);
+      border-color: var(--charcoal);
+    }
+
+    .filter-tab.jain-tab.active {
+      background: var(--emerald-text);
+      border-color: var(--emerald-text);
+      color: #FFFFFF;
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 260px;
+      flex: 0 1 320px;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--charcoal-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 38px 10px 42px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      background: var(--ivory-elevated);
+      color: var(--charcoal);
+      transition: border-color 180ms var(--ease-out);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--gold-text);
+    }
+
+    .menu-category-block {
+      margin-bottom: 48px;
+    }
+
+    .menu-category-block.jain-highlighted {
+      background: rgba(46, 204, 113, 0.05);
+      border: 1px solid rgba(20, 122, 62, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .category-heading-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-hairline);
+      flex-wrap: wrap;
+    }
+
+    .category-heading-row h2 {
+      font-size: 1.65rem;
+    }
+
+    .menu-items-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 820px) {
+      .menu-items-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .menu-item-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: stretch;
+      transition: transform 200ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+    }
+
+    .menu-item-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-gold);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .menu-item-thumb {
+      width: 108px;
+      min-width: 108px;
+      height: 108px;
+      border-radius: var(--radius-sm);
+    }
+
+    @media (max-width: 480px) {
+      .menu-item-card {
+        flex-direction: column;
+      }
+      .menu-item-thumb {
+        width: 100%;
+        height: 170px;
+      }
+    }
+
+    .menu-item-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--charcoal);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      height: 40px;
+    }
+
+    .qty-btn {
+      width: 36px;
+      height: 100%;
+      border: none;
+      background: transparent;
+      color: var(--charcoal);
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qty-btn:hover {
+      background: var(--ivory-surface);
+    }
+
+    .qty-val {
+      min-width: 32px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+
+    /* Forms & Tables (Reservations & Contact) */
+    .form-layout-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      .form-layout-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel-card {
+      background: var(--ivory-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+
+    @media (max-width: 640px) {
+      .panel-card {
+        padding: 20px;
+      }
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    @media (max-width: 640px) {
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      background: var(--ivory);
+      color: var(--charcoal);
+      transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold-text);
+      background: #FFFFFF;
+    }
+
+    .form-control.invalid {
+      border-color: var(--danger);
+    }
+
+    textarea.form-control {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .field-error {
+      font-size: 0.8125rem;
+      color: var(--danger);
+      min-height: 18px;
+    }
+
+    .form-success-box {
+      display: none;
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--emerald-soft);
+      border: 1px solid rgba(20, 122, 62, 0.3);
+      color: var(--emerald-text);
+      font-weight: 500;
+      animation: pageEnter 300ms var(--ease-out) forwards;
+    }
+
+    .form-success-box.visible {
+      display: block;
+    }
+
+    /* Opening Hours Table */
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+
+    .hours-table td:last-child,
+    .hours-table th:last-child {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-weight: 500;
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Availability Calendar Preview */
+    .availability-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 560px) {
+      .availability-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .avail-day-btn {
+      padding: 10px 6px;
+      min-height: 60px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+      background: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      cursor: pointer;
+      transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .avail-day-btn:hover,
+    .avail-day-btn.selected {
+      border-color: var(--charcoal);
+      background: var(--ivory-surface);
+    }
+
+    .avail-slots {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .slot-btn {
+      padding: 8px 14px;
+      min-height: 40px;
+      border: 1px solid var(--border-hairline);
+      background: var(--ivory);
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 180ms var(--ease-out);
+    }
+
+    .slot-btn:hover,
+    .slot-btn.selected {
+      background: var(--charcoal);
+      color: var(--ivory);
+      border-color: var(--charcoal);
+    }
+
+    /* Map & UPI Section */
+    .map-frame-wrap {
+      width: 100%;
+      height: 360px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      background: var(--ivory-surface);
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .upi-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+      background: var(--ivory-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      margin-top: 20px;
+    }
+
+    @media (max-width: 520px) {
+      .upi-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .qr-placeholder {
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+      background: #FFFFFF;
+      padding: 8px;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+    }
+
+    /* Floating WhatsApp Order Action (Respects 15% mobile height cap) */
+    .floating-order-bar {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 150;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 640px) {
+      .floating-order-bar {
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+
+    .floating-wa-btn {
+      min-height: 46px;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--emerald-text);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 28px rgba(20, 122, 62, 0.30);
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .floating-wa-btn:hover {
+      transform: translateY(-2px);
+      background: #106532;
+    }
+
+    /* Cart Slide-Over Drawer & Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(30, 30, 28, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: pageEnter 220ms var(--ease-out) forwards;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 540px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--ivory);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.22);
+    }
+
+    .cart-drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(30, 30, 28, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 260ms var(--ease-out);
+    }
+
+    .cart-drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(420px, 94vw);
+      z-index: 260;
+      background: var(--ivory);
+      border-left: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 320ms var(--ease-out);
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .cart-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .cart-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .cart-footer {
+      padding: 20px 24px;
+      border-top: 1px solid var(--border-hairline);
+      background: var(--ivory-surface);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--charcoal-deep);
+      color: var(--ivory);
+      padding-block: 56px 32px;
+      margin-top: auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 36px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255, 255, 245, 0.12);
+    }
+
+    @media (max-width: 900px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer-heading {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a,
+    .footer-links button {
+      font-size: 0.9375rem;
+      color: rgba(255, 255, 245, 0.8);
+      background: none;
+      border: none;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      transition: color 180ms var(--ease-out);
+    }
+
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.875rem;
+      color: rgba(255, 255, 245, 0.68);
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .hero-bg-wrap {
+        transform: none !important;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      .site-header,
+      .floating-order-bar,
+      .mobile-drawer-backdrop,
+      .mobile-drawer,
+      .cart-drawer-backdrop,
+      .cart-drawer,
+      .carousel-controls,
+      .map-frame-wrap,
+      .btn {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+      }
+      .page-view {
+        display: block !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Single-Row 3-Zone Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark" data-nav-link="home">Ivory All Day Dining</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-nav-link="home">Home</a>
+        <a href="#about" class="nav-link" data-nav-link="about">About</a>
+        <a href="#menu" class="nav-link" data-nav-link="menu">Menu</a>
+        <a href="#reservations" class="nav-link" data-nav-link="reservations">Reservations</a>
+        <a href="#contact" class="nav-link" data-nav-link="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservations" class="btn btn-primary btn-sm btn-header-cta" data-nav-link="reservations">Reserve a Table</a>
+        <button type="button" class="mobile-menu-btn" id="open-mobile-menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-In Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div>
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <span class="font-display" style="font-size:1.25rem;font-weight:700;">Ivory All Day Dining</span>
+        <button type="button" class="icon-btn" id="close-mobile-menu" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile links">
+        <a href="#home" class="mobile-nav-link" data-nav-link="home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-nav-link="about">About</a>
+        <a href="#menu" class="mobile-nav-link" data-nav-link="menu">Menu</a>
+        <a href="#reservations" class="mobile-nav-link" data-nav-link="reservations">Reservations</a>
+        <a href="#contact" class="mobile-nav-link" data-nav-link="contact">Contact</a>
+      </nav>
+    </div>
+    <div style="border-top:1px solid var(--border-hairline);padding-top:16px;display:flex;flex-direction:column;gap:10px;">
+      <a href="#reservations" class="btn btn-primary" data-nav-link="reservations">Reserve a Table</a>
+      <a href="tel:+919545787459" class="btn btn-outline tabular">Call +91 95457 87459</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ==================== 1. HOME PAGE ==================== -->
+    <section id="page-home" class="page-view active" aria-label="Home">
+      <div class="hero-section" id="hero-parallax-container">
+        <div class="hero-bg-wrap media-frame" id="hero-parallax-bg">
+          <img
+            src="/src/assets/images/hero_ivory_dining_1797432704265.jpg"
+            alt="Sunlit interior of Ivory All Day Dining in Swargate, Pune featuring arched ivory walls, brass fixtures, and velvet seating"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            onerror="this.parentElement.classList.add('is-broken')"
+          />
+          <div class="media-fallback">
+            <span class="font-display" style="font-size:1.75rem;">Ivory All Day Dining</span>
+            <span>Dadawadi, Swargate, Pune</span>
+          </div>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <p class="hero-meta-line tabular stagger-item stagger-1">
+            Dadawadi, Swargate, Pune · 4.7 ★ (207 Reviews) · ₹200–800 per person
+          </p>
+          <h1 class="hero-title stagger-item stagger-2">Where Quiet Elegance Meets Culinary Craft</h1>
+          <p class="hero-desc stagger-item stagger-3">
+            A serene, vibrant all-day dining sanctuary in the heart of Swargate. Celebrate timeless Indian classics, dedicated pure Jain specialties, and unhurried family hospitality from noon until late evening.
+          </p>
+          <div class="hero-cta-row stagger-item stagger-4">
+            <a href="#reservations" class="btn btn-gold" data-nav-link="reservations">Reserve a Table</a>
+            <a
+              href="https://wa.me/919545787459?text=Hello%20Ivory%20All%20Dining,%20I%20would%20like%20to%20order%20from%20your%20menu."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-emerald"
+            >
+              Order Online on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Facts Strip -->
+      <div class="facts-strip">
+        <div class="container facts-grid">
+          <div class="fact-cell">
+            <span class="fact-label">Opening Hours</span>
+            <span class="fact-value tabular">12:00 PM – 11:30 PM Daily</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Dining Services</span>
+            <span class="fact-value">Dine-in · Kerbside Pickup · Delivery</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Culinary Highlight</span>
+            <span class="fact-value">Dedicated Pure Jain Kitchen</span>
+          </div>
+          <div class="fact-cell">
+            <span class="fact-label">Guest Rating</span>
+            <span class="fact-value tabular">4.7 / 5.0 across 207 Reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Dishes Carousel -->
+      <section class="section-block" aria-labelledby="featured-dishes-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">Signature Selections</span>
+              <h2 class="section-title" id="featured-dishes-heading">Curated from Our Kitchen</h2>
+              <p class="section-subtitle">
+                Slow-simmered gravies, char-grilled kebabs, and pure Jain thalis prepared fresh for every table.
+              </p>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="icon-btn" id="carousel-prev" aria-label="Previous signature dishes">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button type="button" class="icon-btn" id="carousel-next" aria-label="Next signature dishes">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="featured-carousel-track">
+              <!-- Populated cleanly via JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Column Ambiance Showcase -->
+      <section class="section-block alt-surface" aria-labelledby="ambiance-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">The Space</span>
+              <h2 class="section-title" id="ambiance-heading">Beautiful, Vibrant &amp; Peaceful</h2>
+              <p class="section-subtitle">
+                Designed for multi-generational family lunches, milestone celebrations, and relaxed evening dining without the rush.
+              </p>
+            </div>
+            <a href="#about" class="btn btn-outline btn-sm" data-nav-link="about">Our Story &amp; Team</a>
+          </div>
+
+          <div class="ambiance-grid">
+            <article class="ambiance-card">
+              <div class="media-frame ambiance-media">
+                <img
+                  src="/src/assets/images/hero_ivory_dining_1797432704265.jpg"
+                  alt="Sunlit main dining room with marble tabletops and indoor botanicals at Ivory All Day Dining"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.parentElement.classList.add('is-broken')"
+                />
+                <div class="media-fallback"><span>Botanical Main Hall</span></div>
+              </div>
+              <div class="ambiance-body">
+                <h3>Sunlit Botanical Hall</h3>
+                <p>High timber-beamed ceilings, lush greenery, and generous table spacing create an airy, peaceful daytime sanctuary.</p>
+              </div>
+            </article>
+
+            <article class="ambiance-card">
+              <div class="media-frame ambiance-media">
+                <img
+                  src="/src/assets/images/ambiance_evening_lounge_1797432704929.jpg"
+                  alt="Family dining together inside warm arched plaster alcoves under brass pendant lanterns"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.parentElement.classList.add('is-broken')"
+                />
+                <div class="media-fallback"><span>Warm Family Alcoves</span></div>
+              </div>
+              <div class="ambiance-body">
+                <h3>Intimate Family Alcoves</h3>
+                <p>Plush banquette seating beneath warm brass lanterns, thoughtfully tailored for family gatherings and celebrations.</p>
+              </div>
+            </article>
+
+            <article class="ambiance-card">
+              <div class="media-frame ambiance-media">
+                <img
+                  src="/src/assets/images/dish_dessert_chai_1797432705177.jpg"
+                  alt="Artisanal Chocolate Truffle Cake with gold leaf beside a brass cup of spiced Masala Chai"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.parentElement.classList.add('is-broken')"
+                />
+                <div class="media-fallback"><span>All-Day Hospitality</span></div>
+              </div>
+              <div class="ambiance-body">
+                <h3>Attentive Service</h3>
+                <p>Warm, friendly staff trained in unobtrusive hospitality—whether you are dropping in for masala chai or a five-course dinner.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Times Bar -->
+      <section class="section-block" aria-labelledby="popular-times-heading">
+        <div class="container">
+          <div class="popular-panel">
+            <div class="section-header-row" style="margin-bottom:0;">
+              <div>
+                <span class="eyebrow">Plan Your Visit</span>
+                <h2 class="section-title" id="popular-times-heading">Popular Dining Hours</h2>
+                <p class="section-subtitle">
+                  Typical guest cadence at Dadawadi, Swargate. Reserve ahead for weekend dinner peaks.
+                </p>
+              </div>
+              <div class="day-tabs" id="popular-day-tabs" role="tablist" aria-label="Select day of week">
+                <button type="button" class="day-tab active" data-day="Fri" role="tab" aria-selected="true">Fri</button>
+                <button type="button" class="day-tab" data-day="Sat" role="tab" aria-selected="false">Sat</button>
+                <button type="button" class="day-tab" data-day="Sun" role="tab" aria-selected="false">Sun</button>
+                <button type="button" class="day-tab" data-day="Mon" role="tab" aria-selected="false">Mon–Thu</button>
+              </div>
+            </div>
+
+            <div class="popular-bars" id="popular-bars-chart" aria-label="Hourly restaurant occupancy chart">
+              <!-- Bars rendered via JS -->
+            </div>
+
+            <div class="popular-summary">
+              <p id="popular-times-note" style="font-size:0.9375rem;color:var(--charcoal-muted);">
+                Peak family dining between <strong style="color:var(--charcoal);">7:30 PM – 9:30 PM</strong>. Peaceful lunches between 12:30 PM – 3:00 PM.
+              </p>
+              <div style="display:flex;flex-wrap:wrap;gap:12px;">
+                <a href="#reservations" class="btn btn-primary btn-sm" data-nav-link="reservations">Book Peak Table</a>
+                <a href="#menu" class="btn btn-outline btn-sm" data-nav-link="menu">Browse Full Menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 2. ABOUT PAGE ==================== -->
+    <section id="page-about" class="page-view" aria-label="About Us">
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Our Philosophy</span>
+          <h1>Crafted for Unhurried Pune Hospitality</h1>
+          <p class="section-subtitle">
+            Located in Dadawadi, Swargate, Ivory All Day Dining blends heritage Indian culinary craft with calm, contemporary surroundings.
+          </p>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <div class="container split-grid">
+          <div style="display:flex;flex-direction:column;justify-content:center;gap:18px;">
+            <h2 class="section-title">A Sanctuary of Warmth, Purity &amp; Flavour</h2>
+            <p style="color:var(--charcoal-muted);">
+              Born from a desire to give Swargate families and Pune diners a truly serene destination, Ivory All Day Dining pairs hand-ground spice blends with an atmosphere that feels both celebratory and deeply peaceful.
+            </p>
+            <p style="color:var(--charcoal-muted);">
+              From our signature 24-hour Dal Makhani and crisp tandoor breads to our dedicated Jain kitchen—where separate utensils and strictly curated ingredients honor pure culinary tradition—every plate reflects care, hygiene, and precision.
+            </p>
+            <div style="padding-top:12px;border-top:1px solid var(--border-hairline);display:flex;flex-wrap:wrap;gap:24px;">
+              <div>
+                <span class="fact-label">Average Spend</span>
+                <div class="fact-value tabular">₹200 – ₹800 per person</div>
+              </div>
+              <div>
+                <span class="fact-label">Guest Trust</span>
+                <div class="fact-value tabular">4.7 ★ · 207 Verified Reviews</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="media-frame about-media">
+            <img
+              src="/src/assets/images/ambiance_evening_lounge_1797432704929.jpg"
+              alt="Peaceful family dining alcove at Ivory All Day Dining with arched stone walls and warm brass lighting"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="this.parentElement.classList.add('is-broken')"
+            />
+            <div class="media-fallback"><span>Ivory Dining Room</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission & Values -->
+      <section class="section-block alt-surface">
+        <div class="container">
+          <span class="eyebrow">Mission &amp; Values</span>
+          <h2 class="section-title" style="margin-bottom:32px;">Three Pillars of Every Table</h2>
+          <div class="values-grid">
+            <article class="value-card">
+              <span class="editorial-num">01.</span>
+              <h3 style="font-size:1.3rem;margin-bottom:10px;">Dedicated Jain Excellence</h3>
+              <p style="color:var(--charcoal-muted);font-size:0.95rem;">
+                Thoughtfully crafted Jain specials cooked separately without onion, garlic, or root vegetables—never an afterthought, always full of nuanced flavour.
+              </p>
+            </article>
+            <article class="value-card">
+              <span class="editorial-num">02.</span>
+              <h3 style="font-size:1.3rem;margin-bottom:10px;">Beautiful, Peaceful Ambiance</h3>
+              <p style="color:var(--charcoal-muted);font-size:0.95rem;">
+                Acoustic warmth, soft ivory finishes, and brass candlelight create a vibrant yet tranquil space welcoming multi-generational families.
+              </p>
+            </article>
+            <article class="value-card">
+              <span class="editorial-num">03.</span>
+              <h3 style="font-size:1.3rem;margin-bottom:10px;">Attentive, Friendly Staff</h3>
+              <p style="color:var(--charcoal-muted);font-size:0.95rem;">
+                Our service team anticipates dietary preferences, children’s comfort, and celebratory touches with genuine warmth and unhurried grace.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team Introduction -->
+      <section class="section-block">
+        <div class="container">
+          <span class="eyebrow">Leadership</span>
+          <h2 class="section-title" style="margin-bottom:32px;">The Team Behind Your Table</h2>
+          <div class="team-grid">
+            <article class="team-card">
+              <div class="monogram-seal" aria-hidden="true">RK</div>
+              <div>
+                <h3 style="font-size:1.25rem;">Chef Raghavendra Kulkarni</h3>
+                <p style="font-size:0.875rem;color:var(--gold-text);font-weight:600;margin-top:2px;">Executive Culinary Director</p>
+              </div>
+              <p style="font-size:0.9375rem;color:var(--charcoal-muted);">
+                Two decades refining Maharashtrian, Awadhi, and coastal roast techniques with balanced heirloom spices and seasonal Pune produce.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="monogram-seal" aria-hidden="true">MD</div>
+              <div>
+                <h3 style="font-size:1.25rem;">Chef Mahavir Deshmukh</h3>
+                <p style="font-size:0.875rem;color:var(--emerald-text);font-weight:600;margin-top:2px;">Head of Jain &amp; Vegetarian Kitchen</p>
+              </div>
+              <p style="font-size:0.9375rem;color:var(--charcoal-muted);">
+                Leads our dedicated pure-Jain culinary station, designing fragrant saffron, cashew, and roasted-spice reductions with strict purity protocols.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="monogram-seal" aria-hidden="true">AS</div>
+              <div>
+                <h3 style="font-size:1.25rem;">Ananya Shinde</h3>
+                <p style="font-size:0.875rem;color:var(--gold-text);font-weight:600;margin-top:2px;">General Manager &amp; Maître d’</p>
+              </div>
+              <p style="font-size:0.9375rem;color:var(--charcoal-muted);">
+                Orchestrates dining room pacing, private family celebrations, kerbside pickup, and seamless guest experiences every day of the week.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Highlight -->
+      <section class="section-block alt-surface">
+        <div class="container split-grid">
+          <div style="display:flex;flex-direction:column;justify-content:center;gap:16px;">
+            <span class="eyebrow">Find Us in Swargate</span>
+            <h2 class="section-title">Visit Ivory All Day Dining</h2>
+            <p style="color:var(--charcoal-muted);">
+              <strong>Address:</strong> Sukhararpat near Marata Chamber, opp. Hotel Sundaram Executive, Dadawadi, Swargate, Pune, Maharashtra 411042
+            </p>
+            <p style="color:var(--charcoal-muted);" class="tabular">
+              <strong>Hours:</strong> 12:00 PM – 11:30 PM Daily · <strong>Phone:</strong> <a href="tel:+919545787459" style="text-decoration:underline;">+91 95457 87459</a>
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px;">
+              <a href="#reservations" class="btn btn-primary" data-nav-link="reservations">Reserve a Table</a>
+              <a href="#contact" class="btn btn-outline" data-nav-link="contact">Directions &amp; UPI Info</a>
+            </div>
+          </div>
+          <div class="map-frame-wrap">
+            <iframe
+              title="Ivory All Day Dining Location Map in Swargate, Pune"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=18.5018,73.8567&ll=18.5018,73.8567&z=15&iwloc=near&output=embed&pb=!1m18!1m12!1m3!1d3783.6815!2d73.8567!3d18.5018"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 3. MENU PAGE ==================== -->
+    <section id="page-menu" class="page-view" aria-label="Menu">
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">All-Day Culinary Menu</span>
+          <h1>Curated Plates &amp; Jain Specials</h1>
+          <p class="section-subtitle">
+            Add dishes to your order and send directly via WhatsApp for dine-in pre-order, kerbside pickup, or no-contact delivery.
+          </p>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="menu-toolbar">
+            <div class="filter-tabs" id="menu-category-tabs" role="tablist" aria-label="Menu categories">
+              <button type="button" class="filter-tab active" data-category="all">All Dishes</button>
+              <button type="button" class="filter-tab" data-category="appetizers">Appetizers</button>
+              <button type="button" class="filter-tab" data-category="mains">Main Courses</button>
+              <button type="button" class="filter-tab jain-tab" data-category="jain">Jain Specials</button>
+              <button type="button" class="filter-tab" data-category="desserts">Desserts</button>
+              <button type="button" class="filter-tab" data-category="beverages">Beverages</button>
+            </div>
+
+            <div class="search-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <label for="menu-search-input" class="sr-only">Search menu dishes</label>
+              <input
+                type="search"
+                id="menu-search-input"
+                class="search-input"
+                placeholder="Search dishes, Jain options..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div id="menu-sections-container">
+            <!-- Categorized menu sections rendered dynamically -->
+          </div>
+
+          <div id="menu-empty-state" style="display:none;text-align:center;padding:48px 20px;background:var(--ivory-surface);border:1px solid var(--border-hairline);border-radius:var(--radius-md);">
+            <h3 style="font-size:1.35rem;margin-bottom:8px;">No matching dishes found</h3>
+            <p style="color:var(--charcoal-muted);margin-bottom:16px;">Try searching for Paneer Banjara, Dal Makhani, Jain Thali, or reset filters.</p>
+            <button type="button" class="btn btn-outline btn-sm" id="reset-menu-filters">Show Full Menu</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 4. RESERVATIONS & PARTIES PAGE ==================== -->
+    <section id="page-reservations" class="page-view" aria-label="Reservations and Parties">
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Table Reservations &amp; Celebrations</span>
+          <h1>Reserve Your Table at Ivory</h1>
+          <p class="section-subtitle">
+            Intimate dinners, Sunday family lunches, or private gatherings of 10+ guests. Instant confirmation via WhatsApp.
+          </p>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <div class="container form-layout-grid">
+          <!-- Booking Form -->
+          <div class="panel-card">
+            <h2 style="font-size:1.6rem;margin-bottom:6px;">Book a Table</h2>
+            <p style="color:var(--charcoal-muted);font-size:0.9375rem;margin-bottom:24px;">
+              Complete your seating preferences below to send a direct booking request via WhatsApp.
+            </p>
+
+            <form id="reservation-form" novalidate>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label class="form-label" for="res-name">Full Name *</label>
+                  <input type="text" id="res-name" class="form-control" placeholder="e.g., Aarav Joshi" required />
+                  <span class="field-error" id="err-res-name"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="res-phone">Phone Number *</label>
+                  <input type="tel" id="res-phone" class="form-control tabular" placeholder="+91 95457 87459" required />
+                  <span class="field-error" id="err-res-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label class="form-label" for="res-email">Email Address *</label>
+                  <input type="email" id="res-email" class="form-control" placeholder="you@example.com" required />
+                  <span class="field-error" id="err-res-email"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="res-party">Party Size *</label>
+                  <select id="res-party" class="form-control" required>
+                    <option value="2">2 Guests</option>
+                    <option value="4" selected>4 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10+">10+ Guests (Private Party)</option>
+                  </select>
+                  <span class="field-error" id="err-res-party"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label class="form-label" for="res-date">Preferred Date *</label>
+                  <input type="date" id="res-date" class="form-control tabular" required />
+                  <span class="field-error" id="err-res-date"></span>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="res-time">Preferred Time (12:00 PM – 11:00 PM) *</label>
+                  <input type="time" id="res-time" class="form-control tabular" min="12:00" max="23:00" value="19:30" required />
+                  <span class="field-error" id="err-res-time"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="res-requests">Special Requests</label>
+                <textarea id="res-requests" class="form-control" placeholder="Pure Jain seating, birthday celebration, baby high chair, quiet alcove..."></textarea>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+                <button type="submit" class="btn btn-emerald">Book on WhatsApp</button>
+                <button type="button" id="open-waitlist-btn" class="btn btn-outline">Join Waitlist</button>
+              </div>
+
+              <div class="form-success-box" id="res-success-box" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Sidebar: Availability Calendar Preview & Opening Hours -->
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div class="panel-card">
+              <h3 style="font-size:1.3rem;margin-bottom:6px;">Availability Calendar Preview</h3>
+              <p style="font-size:0.9rem;color:var(--charcoal-muted);">
+                Select a date and seating time to pre-fill your booking form.
+              </p>
+
+              <div class="availability-grid" id="avail-calendar-days">
+                <!-- Rendered via JS -->
+              </div>
+
+              <div style="margin-top:16px;">
+                <span style="font-size:0.8125rem;font-weight:600;color:var(--gold-text);">Open Seating Windows</span>
+                <div class="avail-slots" id="avail-time-slots">
+                  <button type="button" class="slot-btn tabular" data-slot="12:30">12:30 PM</button>
+                  <button type="button" class="slot-btn tabular" data-slot="13:30">1:30 PM</button>
+                  <button type="button" class="slot-btn tabular selected" data-slot="19:30">7:30 PM</button>
+                  <button type="button" class="slot-btn tabular" data-slot="20:30">8:30 PM</button>
+                  <button type="button" class="slot-btn tabular" data-slot="21:30">9:30 PM</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 style="font-size:1.3rem;margin-bottom:4px;">Opening Hours</h3>
+              <p style="font-size:0.875rem;color:var(--charcoal-muted);margin-bottom:8px;">All-day dining service · Kitchen last order at 11:00 PM</p>
+              <table class="hours-table">
+                <tbody>
+                  <tr><td>Monday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Tuesday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Wednesday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Thursday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Friday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Saturday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Sunday</td><td>12:00 PM – 11:30 PM</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== 5. CONTACT PAGE ==================== -->
+    <section id="page-contact" class="page-view" aria-label="Contact Us">
+      <div class="page-header">
+        <div class="container">
+          <span class="eyebrow">Get in Touch</span>
+          <h1>Connect with Ivory All Day Dining</h1>
+          <p class="section-subtitle">
+            Questions about private catering, large family gatherings, Jain menu customisation, or careers? Reach us anytime.
+          </p>
+        </div>
+      </div>
+
+      <section class="section-block">
+        <div class="container form-layout-grid">
+          <!-- Contact Form -->
+          <div class="panel-card">
+            <h2 style="font-size:1.6rem;margin-bottom:6px;">Send Us a Message</h2>
+            <p style="color:var(--charcoal-muted);font-size:0.9375rem;margin-bottom:24px;">
+              Submit your inquiry and dispatch it directly to our hospitality desk on WhatsApp.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="con-name">Your Name *</label>
+                <input type="text" id="con-name" class="form-control" placeholder="e.g., Meera Deshpande" required />
+                <span class="field-error" id="err-con-name"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="con-email">Email Address *</label>
+                <input type="email" id="con-email" class="form-control" placeholder="you@example.com" required />
+                <span class="field-error" id="err-con-email"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="con-subject">Subject *</label>
+                <select id="con-subject" class="form-control" required>
+                  <option value="Inquiry">Inquiry</option>
+                  <option value="Reservation">Reservation</option>
+                  <option value="Catering">Catering</option>
+                  <option value="Employment">Employment</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error" id="err-con-subject"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="con-message">Message *</label>
+                <textarea id="con-message" class="form-control" placeholder="Share how we may assist your visit or event..." required></textarea>
+                <span class="field-error" id="err-con-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-emerald">Send via WhatsApp</button>
+
+              <div class="form-success-box" id="con-success-box" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Contact Details, UPI QR & Opening Hours -->
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div class="panel-card">
+              <h3 style="font-size:1.35rem;margin-bottom:16px;">Restaurant Details</h3>
+
+              <div style="display:flex;flex-direction:column;gap:14px;">
+                <div style="display:flex;align-items:flex-start;gap:12px;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:3px;color:var(--gold-text);" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <div>
+                    <strong style="display:block;font-size:0.9rem;">Address</strong>
+                    <span style="color:var(--charcoal-muted);font-size:0.9375rem;">
+                      Sukhararpat near Marata Chamber, opp. Hotel Sundaram Executive, Dadawadi, Swargate, Pune, Maharashtra 411042
+                    </span>
+                  </div>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--gold-text);" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <div>
+                    <strong style="display:block;font-size:0.9rem;">Phone (Click to Call)</strong>
+                    <a href="tel:+919545787459" class="tabular" style="color:var(--charcoal);font-weight:600;text-decoration:underline;">+91 95457 87459</a>
+                  </div>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--emerald-text);" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <div>
+                    <strong style="display:block;font-size:0.9rem;">WhatsApp Concierge</strong>
+                    <a href="https://wa.me/919545787459" target="_blank" rel="noopener noreferrer" style="color:var(--emerald-text);font-weight:600;text-decoration:underline;">wa.me/919545787459</a>
+                  </div>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:16px;padding-top:8px;">
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="Ivory All Day Dining on Instagram">Instagram</a>
+                  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" aria-label="Ivory All Day Dining on Facebook">Facebook</a>
+                </div>
+              </div>
+
+              <!-- UPI QR Payment Block -->
+              <div class="upi-box">
+                <div class="qr-placeholder" aria-label="UPI QR Code for ivory.alldining@upi">
+                  <svg viewBox="0 0 29 29" width="100%" height="100%" shape-rendering="crispEdges" role="img" aria-label="UPI Payment QR Code">
+                    <rect width="29" height="29" fill="#FFFFFF" />
+                    <path fill="#1E1E1C" d="M1,1h7v7h-7z M2,2v5h5v-5z M3,3h3v3h-3z M21,1h7v7h-7z M22,2v5h5v-5z M23,3h3v3h-3z M1,21h7v7h-7z M2,22v5h5v-5z M3,23h3v3h-3z M10,2h2v2h-2z M14,1h3v2h-3z M11,5h2v3h-2z M15,4h2v2h-2z M18,2h1v4h-1z M10,10h3v3h-3z M15,9h4v2h-4z M20,10h2v3h-2z M24,10h3v2h-3z M1,10h2v4h-2z M5,11h3v2h-3z M9,14h2v3h-2z M13,13h3v3h-3z M18,14h3v2h-3z M23,13h4v3h-4z M2,16h3v3h-3z M6,17h2v2h-2z M11,18h3v3h-3z M16,17h2v4h-2z M20,18h3v3h-3z M25,18h2v4h-2z M10,23h2v4h-2z M14,22h3v3h-3z M19,23h2v3h-2z M23,23h4v4h-4z M13,26h5v1h-5z" />
+                  </svg>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                  <span style="font-size:0.78rem;font-weight:700;color:var(--gold-text);letter-spacing:0.04em;">Instant UPI Payment</span>
+                  <div style="font-weight:600;color:var(--charcoal);" class="tabular">ID: <span id="upi-id-text">ivory.alldining@upi</span></div>
+                  <div style="font-size:0.8125rem;color:var(--charcoal-muted);">Accepted on Google Pay · PhonePe · Paytm</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+                    <a href="upi://pay?pa=ivory.alldining@upi&pn=Ivory%20All%20Day%20Dining&am=0&cu=INR" class="btn btn-gold btn-sm">Pay via UPI App</a>
+                    <button type="button" id="copy-upi-btn" class="btn btn-outline btn-sm">Copy UPI ID</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 style="font-size:1.25rem;margin-bottom:6px;">Opening Hours</h3>
+              <table class="hours-table">
+                <tbody>
+                  <tr><td>Monday – Sunday</td><td>12:00 PM – 11:30 PM</td></tr>
+                  <tr><td>Lunch Service</td><td>12:00 PM – 3:30 PM</td></tr>
+                  <tr><td>Evening Chai &amp; Snacks</td><td>3:30 PM – 7:00 PM</td></tr>
+                  <tr><td>Dinner Service</td><td>7:00 PM – 11:30 PM</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Google Maps -->
+        <div class="container" style="margin-top:40px;">
+          <h3 style="font-size:1.35rem;margin-bottom:14px;">Swargate Location Map</h3>
+          <div class="map-frame-wrap">
+            <iframe
+              title="Google Maps — Ivory All Day Dining, Swargate, Pune"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=18.5018,73.8567&ll=18.5018,73.8567&z=15&iwloc=near&output=embed&pb=!1m18!1m12!1m3!1d3783.6815!2d73.8567!3d18.5018"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Floating Order on WhatsApp / Cart Trigger -->
+  <div class="floating-order-bar">
+    <button type="button" class="floating-wa-btn" id="floating-cart-btn" aria-label="Open order cart and send on WhatsApp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span id="floating-wa-label" class="tabular">Order on WhatsApp</span>
+    </button>
+  </div>
+
+  <!-- Slide-Over Cart & WhatsApp Order Drawer -->
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your Order">
+    <div class="cart-header">
+      <div>
+        <h2 style="font-size:1.35rem;">Your Ivory Order</h2>
+        <span style="font-size:0.8125rem;color:var(--charcoal-muted);" id="cart-count-sub">0 items selected</span>
+      </div>
+      <button type="button" class="icon-btn" id="close-cart-drawer" aria-label="Close order drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items-list">
+      <!-- Rendered via JS -->
+    </div>
+
+    <div class="cart-footer">
+      <div>
+        <label for="order-service-type" class="form-label" style="display:block;margin-bottom:6px;">Service Preference</label>
+        <select id="order-service-type" class="form-control">
+          <option value="No-contact delivery">No-contact delivery</option>
+          <option value="Kerbside pickup">Kerbside pickup</option>
+          <option value="Dine-in pre-order">Dine-in pre-order</option>
+        </select>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:1.1rem;">
+        <span>Total</span>
+        <span id="cart-total-amount" class="tabular">₹0</span>
+      </div>
+      <a
+        id="whatsapp-checkout-link"
+        href="https://wa.me/919545787459?text=Hello%20Ivory%20All%20Dining,%20I%20would%20like%20to%20order..."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-emerald"
+        style="width:100%;"
+      >
+        Send Order on WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <!-- Waitlist & Legal Info Modal -->
+  <div class="modal-backdrop" id="app-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="app-modal-title">
+    <div class="modal-dialog">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+        <h2 id="app-modal-title" style="font-size:1.5rem;">Modal Title</h2>
+        <button type="button" class="icon-btn" id="close-app-modal" aria-label="Close dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="app-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Quiet Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="font-display" style="font-size:1.5rem;font-weight:700;color:var(--ivory);margin-bottom:12px;">
+            Ivory All Day Dining
+          </div>
+          <p style="font-size:0.9375rem;color:rgba(255,255,245,0.75);max-width:34ch;">
+            Sukhararpat near Marata Chamber, opp. Hotel Sundaram Executive, Dadawadi, Swargate, Pune 411042.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Explore</div>
+          <ul class="footer-links">
+            <li><a href="#about" data-nav-link="about">About Us</a></li>
+            <li><a href="#menu" data-nav-link="menu">Menu</a></li>
+            <li><a href="#reservations" data-nav-link="reservations">Reservations</a></li>
+            <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Policies</div>
+          <ul class="footer-links">
+            <li><button type="button" id="open-privacy-modal">Privacy Policy</button></li>
+            <li><button type="button" id="open-terms-modal">Terms of Service</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Hours &amp; Desk</div>
+          <p class="tabular" style="font-size:0.9375rem;color:rgba(255,255,245,0.8);margin-bottom:8px;">
+            Open Daily: 12:00 PM – 11:30 PM
+          </p>
+          <p class="tabular" style="font-size:0.9375rem;margin-bottom:8px;">
+            <a href="tel:+919545787459" style="color:var(--gold);text-decoration:underline;">+91 95457 87459</a>
+          </p>
+          <p style="font-size:0.875rem;color:rgba(255,255,245,0.72);" class="tabular">
+            UPI ID: ivory.alldining@upi
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Ivory All Day Dining, Pune. All rights reserved.</span>
+        <span>Dine-in · Kerbside Pickup · No-Contact Delivery</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ================= MENU DATA ================= */
+      var MENU_ITEMS = [
+        {
+          id: 'paneer-banjara',
+          name: 'Paneer Banjara',
+          category: 'appetizers',
+          categoryLabel: 'Appetizers',
+          price: 320,
+          description: 'Char-grilled cottage cheese skewers marinated in saffron, fresh coriander, yogurt, and Banjara spices, served with mint chutney.',
+          dietary: 'Vegetarian · Jain Option',
+          jain: false,
+          featured: true,
+          image: '/src/assets/images/dish_paneer_banjara_1797432704302.jpg'
+        },
+        {
+          id: 'crispy-corn-chestnut',
+          name: 'Crispy Corn & Water Chestnut',
+          category: 'appetizers',
+          categoryLabel: 'Appetizers',
+          price: 260,
+          description: 'Golden-tossed sweet corn kernels and crunchy water chestnuts finished with crushed Tellicherry pepper and curry leaves.',
+          dietary: 'Vegetarian · Jain Friendly',
+          jain: false,
+          featured: false,
+          image: '/src/assets/images/dish_paneer_banjara_1797432704302.jpg'
+        },
+        {
+          id: 'tandoori-mushroom',
+          name: 'Tandoori Bharwan Mushroom',
+          category: 'appetizers',
+          categoryLabel: 'Appetizers',
+          price: 290,
+          description: 'Button mushrooms stuffed with spiced malai paneer and aged cheddar, blistered over charcoal.',
+          dietary: 'Vegetarian',
+          jain: false,
+          featured: false,
+          image: '/src/assets/images/dish_paneer_banjara_1797432704302.jpg'
+        },
+        {
+          id: 'dal-makhani',
+          name: 'Dal Makhani',
+          category: 'mains',
+          categoryLabel: 'Main Courses',
+          price: 280,
+          description: '24-hour slow-simmered black urad lentils finished with churned white butter, roasted cumin, and velvety cream.',
+          dietary: 'Signature Vegetarian',
+          jain: false,
+          featured: true,
+          image: '/src/assets/images/dish_dal_makhani_1797432704729.jpg'
+        },
+        {
+          id: 'ghee-roast-chicken',
+          name: 'Ghee Roast Chicken',
+          category: 'mains',
+          categoryLabel: 'Main Courses',
+          price: 450,
+          description: 'Succulent chicken slow-roasted in clarified A2 ghee, Byadagi chillies, fenugreek, and crisp curry leaves.',
+          dietary: 'Chef Signature · Non-Veg',
+          jain: false,
+          featured: true,
+          image: '/src/assets/images/dish_ghee_roast_1797432704089.jpg'
+        },
+        {
+          id: 'butter-naan',
+          name: 'Butter Naan',
+          category: 'mains',
+          categoryLabel: 'Main Courses',
+          price: 80,
+          description: 'Hand-stretched clay-tandoor leavened flatbread brushed generously with cultured butter.',
+          dietary: 'Vegetarian · Jain Friendly',
+          jain: false,
+          featured: false,
+          image: '/src/assets/images/dish_paneer_banjara_1797432704302.jpg'
+        },
+        {
+          id: 'subz-diwani-handi',
+          name: 'Subz Diwani Handi',
+          category: 'mains',
+          categoryLabel: 'Main Courses',
+          price: 310,
+          description: 'Seasonal garden vegetables simmered in a royal saffron, cashew, and green cardamom gravy.',
+          dietary: 'Vegetarian',
+          jain: false,
+          featured: false,
+          image: '/src/assets/images/dish_dal_makhani_1797432704729.jpg'
+        },
+        {
+          id: 'jain-thali',
+          name: 'Jain Thali',
+          category: 'jain',
+          categoryLabel: 'Jain Specials',
+          price: 350,
+          description: 'Complete royal satvik platter featuring zero-onion, zero-garlic paneer sabzi, yellow dal, saffron jeera rice, 2 crisp rotis, farsan, salad, and dessert.',
+          dietary: '100% Pure Jain Kitchen',
+          jain: true,
+          featured: true,
+          image: '/src/assets/images/dish_dal_makhani_1797432704729.jpg'
+        },
+        {
+          id: 'jain-paneer-banjara',
+          name: 'Jain Paneer Banjara',
+          category: 'jain',
+          categoryLabel: 'Jain Specials',
+          price: 320,
+          description: 'Prepared in dedicated Jain cookware using rock salt, saffron, fresh coriander, and green chilli—zero onion, zero garlic.',
+          dietary: '100% Pure Jain Kitchen',
+          jain: true,
+          featured: false,
+          image: '/src/assets/images/dish_paneer_banjara_1797432704302.jpg'
+        },
+        {
+          id: 'jain-dal-rice',
+          name: 'Jain Dal Tadka & Jeera Rice',
+          category: 'jain',
+          categoryLabel: 'Jain Specials',
+          price: 260,
+          description: 'Comforting yellow toor dal tempered with pure ghee, cumin, and asafoetida, paired with aged aromatic basmati rice.',
+          dietary: '100% Pure Jain Kitchen',
+          jain: true,
+          featured: false,
+          image: '/src/assets/images/dish_dal_makhani_1797432704729.jpg'
+        },
+        {
+          id: 'chocolate-truffle-cake',
+          name: 'Chocolate Truffle Cake',
+          category: 'desserts',
+          categoryLabel: 'Desserts',
+          price: 380,
+          description: 'Rich multi-layered 70% dark Belgian couverture ganache sponge finished with delicate edible gold leaf.',
+          dietary: 'Eggless · Vegetarian',
+          jain: false,
+          featured: true,
+          image: '/src/assets/images/dish_dessert_chai_1797432705177.jpg'
+        },
+        {
+          id: 'kesar-rasmalai',
+          name: 'Warm Kesar Rasmalai',
+          category: 'desserts',
+          categoryLabel: 'Desserts',
+          price: 190,
+          description: 'Velvety chhena medallions steeped in warm saffron-pistachio milk.',
+          dietary: 'Vegetarian · Jain Friendly',
+          jain: true,
+          featured: false,
+          image: '/src/assets/images/dish_dessert_chai_1797432705177.jpg'
+        },
+        {
+          id: 'masala-chai',
+          name: 'Masala Chai',
+          category: 'beverages',
+          categoryLabel: 'Beverages',
+          price: 60,
+          description: 'Hand-pounded green cardamom, cinnamon, star anise, and Assam CTC brewed slowly with farm milk.',
+          dietary: 'All-Day Brew · Jain Option',
+          jain: false,
+          featured: true,
+          image: '/src/assets/images/dish_dessert_chai_1797432705177.jpg'
+        },
+        {
+          id: 'kesar-thandai',
+          name: 'Kesar Badam Thandai',
+          category: 'beverages',
+          categoryLabel: 'Beverages',
+          price: 140,
+          description: 'Chilled almond, melon seed, rose petal, and saffron elixir lightly spiced with black pepper and fennel.',
+          dietary: 'Jain Friendly',
+          jain: true,
+          featured: false,
+          image: '/src/assets/images/dish_dessert_chai_1797432705177.jpg'
+        },
+        {
+          id: 'fresh-lime-cooler',
+          name: 'Fresh Lime & Mint Cooler',
+          category: 'beverages',
+          categoryLabel: 'Beverages',
+          price: 110,
+          description: 'Pressed Gondhoraj lime, crushed garden mint, sparkling water, and Himalayan black salt.',
+          dietary: 'Jain Friendly',
+          jain: true,
+          featured: false,
+          image: '/src/assets/images/dish_dessert_chai_1797432705177.jpg'
+        }
+      ];
+
+      var CATEGORY_META = [
+        { key: 'appetizers', title: 'Appetizers', desc: 'Char-grilled starters and crisp small plates to open your meal.' },
+        { key: 'mains', title: 'Main Courses & Breads', desc: 'Slow-simmered curries, regional roasts, and fresh tandoor breads.' },
+        { key: 'jain', title: 'Jain Specials', desc: 'Prepared in dedicated Jain cookware with zero onion, garlic, or root vegetables.' },
+        { key: 'desserts', title: 'Desserts', desc: 'Indulgent patisserie and classic Indian sweet finishes.' },
+        { key: 'beverages', title: 'Beverages', desc: 'Artisanal masala chai, cooling infusions, and house coolers.' }
+      ];
+
+      var POPULAR_DATA = {
+        Fri: {
+          note: 'Lively Friday evening energy between 7:30 PM – 10:00 PM. Quiet afternoon seating from 12:00 PM – 4:00 PM.',
+          bars: [32, 58, 65, 42, 26, 28, 44, 72, 92, 96, 80, 48]
+        },
+        Sat: {
+          note: 'Peak weekend family dining from 1:00 PM – 3:00 PM and 7:30 PM – 10:30 PM. Advance table booking advised.',
+          bars: [42, 74, 82, 54, 34, 38, 56, 84, 98, 100, 88, 56]
+        },
+        Sun: {
+          note: 'Beloved Sunday family lunches (12:30 PM – 3:00 PM) and relaxed early dinners (7:00 PM – 9:30 PM).',
+          bars: [52, 86, 90, 62, 36, 40, 60, 88, 95, 86, 66, 40]
+        },
+        Mon: {
+          note: 'Calm weekday lunch and dinner cadence—ideal for unhurried business lunches or peaceful family evenings.',
+          bars: [28, 54, 58, 36, 20, 22, 38, 62, 76, 72, 52, 28]
+        }
+      };
+
+      /* ================= STATE ================= */
+      var cart = {};
+      var currentCategory = 'all';
+      var searchQuery = '';
+      var carouselIndex = 0;
+
+      try {
+        var saved = localStorage.getItem('ivory_cart_v1');
+        if (saved) {
+          cart = JSON.parse(saved) || {};
+        }
+      } catch (e) {
+        cart = {};
+      }
+
+      function saveCart() {
+        try {
+          localStorage.setItem('ivory_cart_v1', JSON.stringify(cart));
+        } catch (e) {
+          /* ignore storage errors */
+        }
+      }
+
+      /* ================= ROUTING (#home, #about, #menu, #reservations, #contact) ================= */
+      var VALID_PAGES = ['home', 'about', 'menu', 'reservations', 'contact'];
+
+      function getPageFromHash() {
+        var raw = (window.location.hash || '#home').replace('#', '').toLowerCase();
+        return VALID_PAGES.indexOf(raw) !== -1 ? raw : 'home';
+      }
+
+      function navigateTo(page, updateHash) {
+        if (VALID_PAGES.indexOf(page) === -1) page = 'home';
+        if (updateHash && window.location.hash !== '#' + page) {
+          window.location.hash = '#' + page;
+          return;
+        }
+
+        VALID_PAGES.forEach(function (p) {
+          var el = document.getElementById('page-' + p);
+          if (el) {
+            if (p === page) {
+              el.classList.add('active');
+            } else {
+              el.classList.remove('active');
+            }
+          }
+        });
+
+        var links = document.querySelectorAll('[data-nav-link]');
+        links.forEach(function (link) {
+          var target = link.getAttribute('data-nav-link');
+          if (target === page) {
+            link.classList.add('active');
+            if (link.tagName === 'A') link.setAttribute('aria-current', 'page');
+          } else {
+            link.classList.remove('active');
+            if (link.tagName === 'A') link.removeAttribute('aria-current');
+          }
+        });
+
+        closeMobileMenu();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      window.addEventListener('hashchange', function () {
+        navigateTo(getPageFromHash(), false);
+      });
+
+      document.querySelectorAll('[data-nav-link]').forEach(function (el) {
+        el.addEventListener('click', function (e) {
+          var target = el.getAttribute('data-nav-link');
+          if (target) {
+            e.preventDefault();
+            navigateTo(target, true);
+          }
+        });
+      });
+
+      /* ================= MOBILE MENU & HEADER SCROLL ================= */
+      var mobileDrawer = document.getElementById('mobile-drawer');
+      var mobileBackdrop = document.getElementById('mobile-drawer-backdrop');
+      var openMobileBtn = document.getElementById('open-mobile-menu');
+      var closeMobileBtn = document.getElementById('close-mobile-menu');
+      var siteHeader = document.getElementById('site-header');
+
+      function openMobileMenu() {
+        mobileDrawer.classList.add('open');
+        mobileBackdrop.classList.add('open');
+        openMobileBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMobileMenu() {
+        mobileDrawer.classList.remove('open');
+        mobileBackdrop.classList.remove('open');
+        openMobileBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      openMobileBtn.addEventListener('click', openMobileMenu);
+      closeMobileBtn.addEventListener('click', closeMobileMenu);
+      mobileBackdrop.addEventListener('click', closeMobileMenu);
+
+      /* Parallax Hero + Header Shadow on Scroll */
+      var heroBg = document.getElementById('hero-parallax-bg');
+      var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      window.addEventListener('scroll', function () {
+        var y = window.scrollY || window.pageYOffset;
+        if (y > 12) {
+          siteHeader.classList.add('scrolled');
+        } else {
+          siteHeader.classList.remove('scrolled');
+        }
+        if (heroBg && !prefersReducedMotion && y < 820) {
+          heroBg.style.setProperty('--parallax-y', (y * 0.22).toFixed(1) + 'px');
+        }
+      }, { passive: true });
+
+      /* ================= CART & WHATSAPP ORDERING ================= */
+      function getCartSummary() {
+        var count = 0;
+        var total = 0;
+        var lines = [];
+        MENU_ITEMS.forEach(function (item) {
+          var qty = cart[item.id] || 0;
+          if (qty > 0) {
+            count += qty;
+            var lineTotal = qty * item.price;
+            total += lineTotal;
+            lines.push({ item: item, qty: qty, lineTotal: lineTotal });
+          }
+        });
+        return { count: count, total: total, lines: lines };
+      }
+
+      function buildWhatsAppOrderUrl() {
+        var summary = getCartSummary();
+        var serviceTypeEl = document.getElementById('order-service-type');
+        var serviceType = serviceTypeEl ? serviceTypeEl.value : 'No-contact delivery';
+
+        if (summary.count === 0) {
+          return 'https://wa.me/919545787459?text=' + encodeURIComponent('Hello Ivory All Dining, I would like to order from your menu.');
+        }
+
+        var parts = ['Hello Ivory All Dining, I would like to order:'];
+        summary.lines.forEach(function (entry) {
+          parts.push('- ' + entry.qty + 'x ' + entry.item.name + ' (Rs. ' + entry.lineTotal + ')');
+        });
+        parts.push('Total: Rs. ' + summary.total);
+        parts.push('Preference: ' + serviceType);
+        return 'https://wa.me/919545787459?text=' + encodeURIComponent(parts.join('\n'));
+      }
+
+      function addToCart(id) {
+        cart[id] = (cart[id] || 0) + 1;
+        saveCart();
+        syncCartUI();
+      }
+
+      function updateCartQty(id, delta) {
+        var next = (cart[id] || 0) + delta;
+        if (next <= 0) {
+          delete cart[id];
+        } else {
+          cart[id] = next;
+        }
+        saveCart();
+        syncCartUI();
+      }
+
+      function syncCartUI() {
+        var summary = getCartSummary();
+        var floatingLabel = document.getElementById('floating-wa-label');
+        var cartCountSub = document.getElementById('cart-count-sub');
+        var cartTotalEl = document.getElementById('cart-total-amount');
+        var checkoutLink = document.getElementById('whatsapp-checkout-link');
+        var cartListEl = document.getElementById('cart-items-list');
+
+        if (summary.count > 0) {
+          floatingLabel.textContent = 'Order on WhatsApp (' + summary.count + ' · ₹' + summary.total + ')';
+        } else {
+          floatingLabel.textContent = 'Order on WhatsApp';
+        }
+
+        cartCountSub.textContent = summary.count + (summary.count === 1 ? ' item selected' : ' items selected');
+        cartTotalEl.textContent = '₹' + summary.total;
+        checkoutLink.setAttribute('href', buildWhatsAppOrderUrl());
+
+        if (summary.lines.length === 0) {
+          cartListEl.innerHTML = '<div style="text-align:center;padding:36px 12px;color:var(--charcoal-muted);"><p style="margin-bottom:14px;">Your order basket is currently empty.</p><button type="button" class="btn btn-outline btn-sm" id="cart-browse-menu-btn">Explore Menu</button></div>';
+          var browseBtn = document.getElementById('cart-browse-menu-btn');
+          if (browseBtn) {
+            browseBtn.addEventListener('click', function () {
+              closeCartDrawer();
+              navigateTo('menu', true);
+            });
+          }
+        } else {
+          cartListEl.innerHTML = summary.lines.map(function (entry) {
+            return (
+              '<div class="cart-item-row">' +
+                '<div>' +
+                  '<div style="font-weight:600;color:var(--charcoal);">' + entry.item.name + '</div>' +
+                  '<div class="tabular" style="font-size:0.85rem;color:var(--charcoal-muted);">₹' + entry.item.price + ' each · Line ₹' + entry.lineTotal + '</div>' +
+                '</div>' +
+                '<div class="qty-stepper">' +
+                  '<button type="button" class="qty-btn" data-cart-dec="' + entry.item.id + '" aria-label="Decrease quantity of ' + entry.item.name + '">−</button>' +
+                  '<span class="qty-val tabular">' + entry.qty + '</span>' +
+                  '<button type="button" class="qty-btn" data-cart-inc="' + entry.item.id + '" aria-label="Increase quantity of ' + entry.item.name + '">+</button>' +
+                '</div>' +
+              '</div>'
+            );
+          }).join('');
+
+          cartListEl.querySelectorAll('[data-cart-dec]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              updateCartQty(btn.getAttribute('data-cart-dec'), -1);
+            });
+          });
+          cartListEl.querySelectorAll('[data-cart-inc]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              updateCartQty(btn.getAttribute('data-cart-inc'), 1);
+            });
+          });
+        }
+
+        renderCarousel();
+        renderMenu();
+      }
+
+      /* Cart Drawer Controls */
+      var cartDrawer = document.getElementById('cart-drawer');
+      var cartBackdrop = document.getElementById('cart-drawer-backdrop');
+      var floatingCartBtn = document.getElementById('floating-cart-btn');
+      var closeCartBtn = document.getElementById('close-cart-drawer');
+      var serviceSelect = document.getElementById('order-service-type');
+
+      function openCartDrawer() {
+        cartDrawer.classList.add('open');
+        cartBackdrop.classList.add('open');
+      }
+
+      function closeCartDrawer() {
+        cartDrawer.classList.remove('open');
+        cartBackdrop.classList.remove('open');
+      }
+
+      floatingCartBtn.addEventListener('click', openCartDrawer);
+      closeCartBtn.addEventListener('click', closeCartDrawer);
+      cartBackdrop.addEventListener('click', closeCartDrawer);
+      serviceSelect.addEventListener('change', function () {
+        document.getElementById('whatsapp-checkout-link').setAttribute('href', buildWhatsAppOrderUrl());
+      });
+
+      /* ================= FEATURED DISHES CAROUSEL ================= */
+      var featuredItems = MENU_ITEMS.filter(function (i) { return i.featured; });
+
+      function renderCarousel() {
+        var track = document.getElementById('featured-carousel-track');
+        if (!track) return;
+
+        track.innerHTML = featuredItems.map(function (item) {
+          var qty = cart[item.id] || 0;
+          var actionHTML = qty > 0
+            ? '<div class="qty-stepper">' +
+                '<button type="button" class="qty-btn" data-add-dec="' + item.id + '" aria-label="Remove one ' + item.name + '">−</button>' +
+                '<span class="qty-val tabular">' + qty + '</span>' +
+                '<button type="button" class="qty-btn" data-add-inc="' + item.id + '" aria-label="Add one ' + item.name + '">+</button>' +
+              '</div>'
+            : '<button type="button" class="btn btn-outline btn-sm" data-add-id="' + item.id + '">Add to Order</button>';
+
+          return (
+            '<article class="dish-card">' +
+              '<div class="media-frame dish-card-media">' +
+                '<img src="' + item.image + '" alt="' + item.name + ' plated at Ivory All Day Dining" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add(\'is-broken\')" />' +
+                '<div class="media-fallback"><span class="font-display">' + item.name + '</span></div>' +
+              '</div>' +
+              '<div class="dish-card-body">' +
+                '<span class="dish-meta-text ' + (item.jain ? 'is-jain' : '') + '">' + item.categoryLabel + ' · ' + item.dietary + '</span>' +
+                '<div class="dish-title-row">' +
+                  '<h3 class="dish-title">' + item.name + '</h3>' +
+                  '<span class="dish-price tabular">₹' + item.price + '</span>' +
+                '</div>' +
+                '<p class="dish-desc">' + item.description + '</p>' +
+                '<div class="dish-card-footer">' +
+                  actionHTML +
+                  '<a href="#menu" class="nav-link" style="font-size:0.85rem;" data-nav-link="menu">Full Menu</a>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        bindAddButtons(track);
+        track.querySelectorAll('[data-nav-link]').forEach(function (el) {
+          el.addEventListener('click', function (e) {
+            e.preventDefault();
+            navigateTo(el.getAttribute('data-nav-link'), true);
+          });
+        });
+        updateCarouselTransform();
+      }
+
+      function updateCarouselTransform() {
+        var track = document.getElementById('featured-carousel-track');
+        if (!track || !track.children.length) return;
+        var perView = window.innerWidth <= 640 ? 1 : (window.innerWidth <= 1024 ? 2 : 3);
+        var maxIdx = Math.max(0, featuredItems.length - perView);
+        if (carouselIndex > maxIdx) carouselIndex = maxIdx;
+        if (carouselIndex < 0) carouselIndex = 0;
+
+        var cardWidth = track.children[0].getBoundingClientRect().width;
+        var offset = carouselIndex * (cardWidth + 24);
+        track.style.transform = 'translateX(-' + offset.toFixed(1) + 'px)';
+      }
+
+      document.getElementById('carousel-prev').addEventListener('click', function () {
+        carouselIndex = Math.max(0, carouselIndex - 1);
+        updateCarouselTransform();
+      });
+
+      document.getElementById('carousel-next').addEventListener('click', function () {
+        var perView = window.innerWidth <= 640 ? 1 : (window.innerWidth <= 1024 ? 2 : 3);
+        var maxIdx = Math.max(0, featuredItems.length - perView);
+        carouselIndex = carouselIndex >= maxIdx ? 0 : carouselIndex + 1;
+        updateCarouselTransform();
+      });
+
+      window.addEventListener('resize', updateCarouselTransform);
+
+      /* ================= POPULAR TIMES CHART ================= */
+      var HOURS_LABELS = ['12p', '1p', '2p', '3p', '4p', '5p', '6p', '7p', '8p', '9p', '10p', '11p'];
+
+      function renderPopularTimes(dayKey) {
+        var data = POPULAR_DATA[dayKey] || POPULAR_DATA.Fri;
+        var chart = document.getElementById('popular-bars-chart');
+        var note = document.getElementById('popular-times-note');
+        if (!chart) return;
+
+        chart.innerHTML = data.bars.map(function (pct, idx) {
+          var isPeak = pct >= 80;
+          return (
+            '<div class="bar-col" title="' + HOURS_LABELS[idx] + ': ' + pct + '% typical occupancy">' +
+              '<div class="bar-track">' +
+                '<div class="bar-fill ' + (isPeak ? 'peak' : '') + '" style="--bar-h:' + pct + '%;--bar-delay:' + (idx * 35) + 'ms;"></div>' +
+              '</div>' +
+              '<span class="bar-hour tabular">' + HOURS_LABELS[idx] + '</span>' +
+            '</div>'
+          );
+        }).join('');
+
+        if (note) note.textContent = data.note;
+      }
+
+      document.querySelectorAll('#popular-day-tabs .day-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('#popular-day-tabs .day-tab').forEach(function (t) {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          renderPopularTimes(tab.getAttribute('data-day'));
+        });
+      });
+
+      /* ================= MENU RENDER & FILTERING ================= */
+      function bindAddButtons(container) {
+        container.querySelectorAll('[data-add-id]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            addToCart(btn.getAttribute('data-add-id'));
+          });
+        });
+        container.querySelectorAll('[data-add-inc]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            updateCartQty(btn.getAttribute('data-add-inc'), 1);
+          });
+        });
+        container.querySelectorAll('[data-add-dec]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            updateCartQty(btn.getAttribute('data-add-dec'), -1);
+          });
+        });
+      }
+
+      function renderMenu() {
+        var container = document.getElementById('menu-sections-container');
+        var emptyState = document.getElementById('menu-empty-state');
+        if (!container) return;
+
+        var q = searchQuery.trim().toLowerCase();
+        var catsToShow = currentCategory === 'all'
+          ? CATEGORY_META
+          : CATEGORY_META.filter(function (c) { return c.key === currentCategory; });
+
+        var totalRendered = 0;
+        var html = '';
+
+        catsToShow.forEach(function (cat) {
+          var items = MENU_ITEMS.filter(function (item) {
+            if (item.category !== cat.key) return false;
+            if (!q) return true;
+            return (
+              item.name.toLowerCase().indexOf(q) !== -1 ||
+              item.description.toLowerCase().indexOf(q) !== -1 ||
+              item.dietary.toLowerCase().indexOf(q) !== -1
+            );
+          });
+
+          if (!items.length) return;
+          totalRendered += items.length;
+
+          var isJainCat = cat.key === 'jain';
+          html += (
+            '<div class="menu-category-block ' + (isJainCat ? 'jain-highlighted' : '') + '">' +
+              '<div class="category-heading-row">' +
+                '<div>' +
+                  '<h2 style="' + (isJainCat ? 'color:var(--emerald-text);' : '') + '">' + cat.title + '</h2>' +
+                  '<p style="font-size:0.9375rem;color:var(--charcoal-muted);margin-top:4px;">' + cat.desc + '</p>' +
+                '</div>' +
+                '<span class="tabular" style="font-size:0.875rem;color:var(--charcoal-muted);font-weight:600;">' + items.length + (items.length === 1 ? ' Dish' : ' Dishes') + '</span>' +
+              '</div>' +
+              '<div class="menu-items-grid">' +
+                items.map(function (item) {
+                  var qty = cart[item.id] || 0;
+                  var actionControl = qty > 0
+                    ? '<div class="qty-stepper">' +
+                        '<button type="button" class="qty-btn" data-add-dec="' + item.id + '" aria-label="Remove one ' + item.name + '">−</button>' +
+                        '<span class="qty-val tabular">' + qty + '</span>' +
+                        '<button type="button" class="qty-btn" data-add-inc="' + item.id + '" aria-label="Add one ' + item.name + '">+</button>' +
+                      '</div>'
+                    : '<button type="button" class="btn btn-primary btn-sm" data-add-id="' + item.id + '">Add to Cart</button>';
+
+                  return (
+                    '<article class="menu-item-card">' +
+                      '<div class="media-frame menu-item-thumb">' +
+                        '<img src="' + item.image + '" alt="' + item.name + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add(\'is-broken\')" />' +
+                        '<div class="media-fallback" style="font-size:0.75rem;"><span>' + item.name + '</span></div>' +
+                      '</div>' +
+                      '<div class="menu-item-content">' +
+                        '<div>' +
+                          '<div style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:4px;">' +
+                            '<h3 style="font-size:1.18rem;">' + item.name + '</h3>' +
+                            '<span class="tabular" style="font-weight:700;font-size:1.05rem;">₹' + item.price + '</span>' +
+                          '</div>' +
+                          '<div style="font-size:0.78rem;font-weight:600;margin-bottom:6px;color:' + (item.jain ? 'var(--emerald-text)' : 'var(--gold-text)') + ';">' + item.dietary + '</div>' +
+                          '<p style="font-size:0.9rem;color:var(--charcoal-muted);">' + item.description + '</p>' +
+                        '</div>' +
+                        '<div style="display:flex;align-items:center;justify-content:flex-end;">' +
+                          actionControl +
+                        '</div>' +
+                      '</div>' +
+                    '</article>'
+                  );
+                }).join('') +
+              '</div>' +
+            '</div>'
+          );
+        });
+
+        container.innerHTML = html;
+        emptyState.style.display = totalRendered === 0 ? 'block' : 'none';
+        bindAddButtons(container);
+      }
+
+      document.querySelectorAll('#menu-category-tabs .filter-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('#menu-category-tabs .filter-tab').forEach(function (t) {
+            t.classList.remove('active');
+          });
+          tab.classList.add('active');
+          currentCategory = tab.getAttribute('data-category');
+          renderMenu();
+        });
+      });
+
+      var searchInput = document.getElementById('menu-search-input');
+      searchInput.addEventListener('input', function () {
+        searchQuery = searchInput.value;
+        renderMenu();
+      });
+
+      document.getElementById('reset-menu-filters').addEventListener('click', function () {
+        searchQuery = '';
+        searchInput.value = '';
+        currentCategory = 'all';
+        document.querySelectorAll('#menu-category-tabs .filter-tab').forEach(function (t) {
+          t.classList.toggle('active', t.getAttribute('data-category') === 'all');
+        });
+        renderMenu();
+      });
+
+      /* ================= RESERVATIONS CALENDAR & FORM ================= */
+      var resDateInput = document.getElementById('res-date');
+      var resTimeInput = document.getElementById('res-time');
+      var todayStr = new Date().toISOString().split('T')[0];
+      resDateInput.setAttribute('min', todayStr);
+      resDateInput.value = todayStr;
+
+      function renderAvailabilityCalendar() {
+        var grid = document.getElementById('avail-calendar-days');
+        if (!grid) return;
+        var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+        var html = '';
+        for (var i = 0; i < 7; i++) {
+          var d = new Date();
+          d.setDate(d.getDate() + i);
+          var iso = d.toISOString().split('T')[0];
+          var dayName = days[d.getDay()];
+          var dateNum = d.getDate();
+          html += (
+            '<button type="button" class="avail-day-btn ' + (i === 0 ? 'selected' : '') + '" data-cal-date="' + iso + '">' +
+              '<span style="font-size:0.75rem;color:var(--charcoal-muted);">' + dayName + '</span>' +
+              '<span class="tabular" style="font-weight:700;font-size:1rem;">' + dateNum + '</span>' +
+            '</button>'
+          );
+        }
+        grid.innerHTML = html;
+
+        grid.querySelectorAll('.avail-day-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            grid.querySelectorAll('.avail-day-btn').forEach(function (b) { b.classList.remove('selected'); });
+            btn.classList.add('selected');
+            resDateInput.value = btn.getAttribute('data-cal-date');
+          });
+        });
+      }
+
+      document.querySelectorAll('#avail-time-slots .slot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#avail-time-slots .slot-btn').forEach(function (b) { b.classList.remove('selected'); });
+          btn.classList.add('selected');
+          resTimeInput.value = btn.getAttribute('data-slot');
+        });
+      });
+
+      function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      }
+
+      function isValidPhone(phone) {
+        var digits = phone.replace(/\D/g, '');
+        return digits.length >= 10 && digits.length <= 13;
+      }
+
+      function setFieldError(inputEl, errEl, msg) {
+        if (msg) {
+          inputEl.classList.add('invalid');
+          errEl.textContent = msg;
+        } else {
+          inputEl.classList.remove('invalid');
+          errEl.textContent = '';
+        }
+      }
+
+      document.getElementById('reservation-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameEl = document.getElementById('res-name');
+        var phoneEl = document.getElementById('res-phone');
+        var emailEl = document.getElementById('res-email');
+        var partyEl = document.getElementById('res-party');
+        var dateEl = document.getElementById('res-date');
+        var timeEl = document.getElementById('res-time');
+        var reqEl = document.getElementById('res-requests');
+        var successBox = document.getElementById('res-success-box');
+
+        var valid = true;
+
+        if (!nameEl.value.trim() || nameEl.value.trim().length < 2) {
+          setFieldError(nameEl, document.getElementById('err-res-name'), 'Please enter your full name.');
+          valid = false;
+        } else {
+          setFieldError(nameEl, document.getElementById('err-res-name'), '');
+        }
+
+        if (!isValidPhone(phoneEl.value)) {
+          setFieldError(phoneEl, document.getElementById('err-res-phone'), 'Please enter a valid 10-digit mobile number.');
+          valid = false;
+        } else {
+          setFieldError(phoneEl, document.getElementById('err-res-phone'), '');
+        }
+
+        if (!isValidEmail(emailEl.value.trim())) {
+          setFieldError(emailEl, document.getElementById('err-res-email'), 'Please enter a valid email address.');
+          valid = false;
+        } else {
+          setFieldError(emailEl, document.getElementById('err-res-email'), '');
+        }
+
+        if (!dateEl.value) {
+          setFieldError(dateEl, document.getElementById('err-res-date'), 'Please select a date.');
+          valid = false;
+        } else {
+          setFieldError(dateEl, document.getElementById('err-res-date'), '');
+        }
+
+        if (!timeEl.value) {
+          setFieldError(timeEl, document.getElementById('err-res-time'), 'Please choose a dining time.');
+          valid = false;
+        } else {
+          setFieldError(timeEl, document.getElementById('err-res-time'), '');
+        }
+
+        if (!valid) {
+          successBox.classList.remove('visible');
+          return;
+        }
+
+        var reqText = reqEl.value.trim() || 'None';
+        var msg = 'Table booking for ' + nameEl.value.trim() +
+          ' on ' + dateEl.value +
+          ' at ' + timeEl.value +
+          ' for ' + partyEl.value + ' people' +
+          ' - Special requests: ' + reqText;
+
+        var waUrl = 'https://wa.me/919545787459?text=' + encodeURIComponent(msg);
+
+        successBox.textContent = '';
+        var summaryText = document.createTextNode(
+          'Table request prepared for ' + nameEl.value.trim() + ' (' + partyEl.value + ' guests on ' + dateEl.value + ' at ' + timeEl.value + '). '
+        );
+        var waAnchor = document.createElement('a');
+        waAnchor.href = waUrl;
+        waAnchor.target = '_blank';
+        waAnchor.rel = 'noopener noreferrer';
+        waAnchor.style.textDecoration = 'underline';
+        waAnchor.style.fontWeight = '700';
+        waAnchor.textContent = 'Open WhatsApp Booking';
+
+        successBox.appendChild(summaryText);
+        successBox.appendChild(waAnchor);
+        successBox.classList.add('visible');
+
+        waAnchor.click();
+      });
+
+      /* ================= CONTACT FORM ================= */
+      document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameEl = document.getElementById('con-name');
+        var emailEl = document.getElementById('con-email');
+        var subEl = document.getElementById('con-subject');
+        var msgEl = document.getElementById('con-message');
+        var successBox = document.getElementById('con-success-box');
+
+        var valid = true;
+
+        if (!nameEl.value.trim() || nameEl.value.trim().length < 2) {
+          setFieldError(nameEl, document.getElementById('err-con-name'), 'Please enter your name.');
+          valid = false;
+        } else {
+          setFieldError(nameEl, document.getElementById('err-con-name'), '');
+        }
+
+        if (!isValidEmail(emailEl.value.trim())) {
+          setFieldError(emailEl, document.getElementById('err-con-email'), 'Please enter a valid email address.');
+          valid = false;
+        } else {
+          setFieldError(emailEl, document.getElementById('err-con-email'), '');
+        }
+
+        if (!msgEl.value.trim() || msgEl.value.trim().length < 6) {
+          setFieldError(msgEl, document.getElementById('err-con-message'), 'Please write a short message.');
+          valid = false;
+        } else {
+          setFieldError(msgEl, document.getElementById('err-con-message'), '');
+        }
+
+        if (!valid) {
+          successBox.classList.remove('visible');
+          return;
+        }
+
+        var waText = 'Contact Inquiry (' + subEl.value + ') from ' + nameEl.value.trim() + ' (' + emailEl.value.trim() + '): ' + msgEl.value.trim();
+        var waUrl = 'https://wa.me/919545787459?text=' + encodeURIComponent(waText);
+
+        successBox.textContent = '';
+        var confirmText = document.createTextNode("Thank you! We'll get back to you within 24 hours. ");
+        var waContactAnchor = document.createElement('a');
+        waContactAnchor.href = waUrl;
+        waContactAnchor.target = '_blank';
+        waContactAnchor.rel = 'noopener noreferrer';
+        waContactAnchor.style.textDecoration = 'underline';
+        waContactAnchor.style.fontWeight = '700';
+        waContactAnchor.textContent = 'Continue on WhatsApp';
+
+        successBox.appendChild(confirmText);
+        successBox.appendChild(waContactAnchor);
+        successBox.classList.add('visible');
+
+        waContactAnchor.click();
+      });
+
+      /* ================= COPY UPI ID ================= */
+      document.getElementById('copy-upi-btn').addEventListener('click', function () {
+        var btn = this;
+        var upi = 'ivory.alldining@upi';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(upi).then(function () {
+            btn.textContent = 'Copied';
+            setTimeout(function () { btn.textContent = 'Copy UPI ID'; }, 2000);
+          });
+        } else {
+          btn.textContent = upi;
+          setTimeout(function () { btn.textContent = 'Copy UPI ID'; }, 2500);
+        }
+      });
+
+      /* ================= MODALS (WAITLIST, PRIVACY, TERMS) ================= */
+      var modalBackdrop = document.getElementById('app-modal-backdrop');
+      var modalTitle = document.getElementById('app-modal-title');
+      var modalBody = document.getElementById('app-modal-body');
+
+      function openModal(title, htmlContent) {
+        modalTitle.textContent = title;
+        modalBody.innerHTML = htmlContent;
+        modalBackdrop.classList.add('open');
+      }
+
+      function closeModal() {
+        modalBackdrop.classList.remove('open');
+      }
+
+      document.getElementById('close-app-modal').addEventListener('click', closeModal);
+      modalBackdrop.addEventListener('click', function (e) {
+        if (e.target === modalBackdrop) closeModal();
+      });
+
+      document.getElementById('open-waitlist-btn').addEventListener('click', function () {
+        openModal(
+          'Join Dining Waitlist',
+          '<p style="color:var(--charcoal-muted);margin-bottom:18px;font-size:0.9375rem;">For busy weekend evenings, join our priority SMS/WhatsApp waitlist and our host desk will message you 15 minutes before your table opens.</p>' +
+          '<form id="waitlist-form" novalidate>' +
+            '<div class="form-field"><label class="form-label" for="wl-name">Full Name *</label><input type="text" id="wl-name" class="form-control" required /><span class="field-error" id="err-wl-name"></span></div>' +
+            '<div class="form-field"><label class="form-label" for="wl-phone">WhatsApp Number *</label><input type="tel" id="wl-phone" class="form-control tabular" placeholder="+91 95457 87459" required /><span class="field-error" id="err-wl-phone"></span></div>' +
+            '<div class="form-field"><label class="form-label" for="wl-size">Party Size</label><select id="wl-size" class="form-control"><option value="2">2 Guests</option><option value="4">4 Guests</option><option value="6">6 Guests</option><option value="8+">8+ Guests</option></select></div>' +
+            '<button type="submit" class="btn btn-primary" style="width:100%;">Confirm Waitlist Spot</button>' +
+            '<div class="form-success-box" id="wl-success-box"></div>' +
+          '</form>'
+        );
+
+        document.getElementById('waitlist-form').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var wlName = document.getElementById('wl-name');
+          var wlPhone = document.getElementById('wl-phone');
+          var wlSize = document.getElementById('wl-size');
+          var wlSuccess = document.getElementById('wl-success-box');
+          var ok = true;
+
+          if (!wlName.value.trim()) {
+            setFieldError(wlName, document.getElementById('err-wl-name'), 'Please enter your name.');
+            ok = false;
+          } else {
+            setFieldError(wlName, document.getElementById('err-wl-name'), '');
+          }
+          if (!isValidPhone(wlPhone.value)) {
+            setFieldError(wlPhone, document.getElementById('err-wl-phone'), 'Please enter a valid 10-digit phone number.');
+            ok = false;
+          } else {
+            setFieldError(wlPhone, document.getElementById('err-wl-phone'), '');
+          }
+          if (!ok) return;
+
+          var msg = 'Waitlist request: ' + wlName.value.trim() + ' (' + wlSize.value + ' guests, Phone: ' + wlPhone.value.trim() + ')';
+          wlSuccess.textContent = '';
+          wlSuccess.appendChild(document.createTextNode('Added to our priority waitlist for ' + wlSize.value + ' guests. '));
+          var wlAnchor = document.createElement('a');
+          wlAnchor.href = 'https://wa.me/919545787459?text=' + encodeURIComponent(msg);
+          wlAnchor.target = '_blank';
+          wlAnchor.rel = 'noopener noreferrer';
+          wlAnchor.style.textDecoration = 'underline';
+          wlAnchor.style.fontWeight = '700';
+          wlAnchor.textContent = 'Notify Desk on WhatsApp';
+          wlSuccess.appendChild(wlAnchor);
+          wlSuccess.classList.add('visible');
+        });
+      });
+
+      document.getElementById('open-privacy-modal').addEventListener('click', function () {
+        openModal(
+          'Privacy Policy',
+          '<p style="color:var(--charcoal-muted);margin-bottom:12px;">Ivory All Day Dining respects your privacy. Details entered in our reservation, waitlist, or contact forms are formatted locally in your browser to initiate a WhatsApp message or direct inquiry.</p>' +
+          '<p style="color:var(--charcoal-muted);">Your selected menu basket is stored only in your browser’s local storage for convenience and is never shared with third-party advertisers.</p>'
+        );
+      });
+
+      document.getElementById('open-terms-modal').addEventListener('click', function () {
+        openModal(
+          'Terms of Service',
+          '<p style="color:var(--charcoal-muted);margin-bottom:12px;">Table reservations are held for 15 minutes past the confirmed seating time. For groups of 10 or more, please notify us at least 3 hours prior to arrival.</p>' +
+          '<p style="color:var(--charcoal-muted);">Menu prices are listed in Indian Rupees (INR). Dedicated Jain preparations are available daily from 12:00 PM to 11:00 PM.</p>'
+        );
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeMobileMenu();
+          closeCartDrawer();
+          closeModal();
+        }
+      });
+
+      /* ================= INITIALIZE ================= */
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+      renderPopularTimes('Fri');
+      renderAvailabilityCalendar();
+      syncCartUI();
+      navigateTo(getPageFromHash(), false);
+    })();
+  </script>
+</body>
+</html>
